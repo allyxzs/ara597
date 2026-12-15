@@ -1,0 +1,8 @@
+{
+  "nome": "Acervo do bairro (exemplo fictício)",
+  "itens": [
+    {"codigo": "H-001", "titulo": "Ata de fundação da associação de moradores", "tipo": "documento", "ano": 1962, "origem": "Bairro fictício", "fonte": "Doação da família fundadora", "estado": "frágil", "localizacao": "Caixa 1 · prateleira A", "descricao": "Papel amarelado, tinta desbotando."},
+    {"codigo": "H-003", "titulo": "Mapa manuscrito das primeiras ruas", "tipo": "mapa", "ano": 1958, "origem": "Loteamento fictício", "fonte": "Arquivo público municipal", "estado": "crítico", "localizacao": "Caixa 2 · prateleira B"},
+    {"codigo": "H-004", "titulo": "Depoimento gravado de morador antigo", "tipo": "áudio", "ano": 2019, "origem": "Entrevista domiciliar", "fonte": "Entrevista do projeto", "estado": "bom", "localizacao": "Caixa digital 1"}
+  ]
+}
